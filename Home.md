@@ -1,8 +1,6 @@
 # The paper
 
-Balancing Zero-sum Games with One Variable per Strategy
-
-[http://www.cs.cornell.edu/~ajul/zerosum/]
+[Balancing Zero-sum Games with One Variable per Strategy](http://www.cs.cornell.edu/~ajul/zerosum/)
 
 # Python
 
@@ -30,4 +28,4 @@ The following specific handicap functions are implemented:
 
 # gs (Google Apps Script)
 
-This contains a Google Apps Script implementation of Sinkhorn's algorithm, which computes handicaps for a multiplicative handicap function. An example Google Sheet running this script can be found [https://docs.google.com/spreadsheets/d/1qLhMrUB4KQmgUra4EL6dXGb-rVjnJznIQoQ3z6gV60o here]; make a copy to play around with it.
+This contains a Google Apps Script implementation of Sinkhorn's algorithm, which computes handicaps for a multiplicative handicap function. An example Google Sheet running this script can be found [here](https://docs.google.com/spreadsheets/d/1qLhMrUB4KQmgUra4EL6dXGb-rVjnJznIQoQ3z6gV60o); make a copy to play around with it.
