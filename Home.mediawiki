@@ -1,0 +1,10 @@
+== Python ==
+
+=== zerosum.balance: The core functionality ===
+
+==== Specific handicap functions ====
+
+* [[Hazard]]
+* [[Lanchester]]
+* [[Logistic]]
+* [[Multiplicative]]
