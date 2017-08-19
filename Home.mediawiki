@@ -1,10 +1,25 @@
+== The paper ==
+
+Balancing Zero-sum Games with One Variable per Strategy
+
+[http://www.cs.cornell.edu/~ajul/zerosum/]
+
 == Python ==
 
-=== zerosum.balance: The core functionality ===
+=== balance: The core functionality ===
+
+See [[balance]] for details. This module contains the core functionality of defining handicap functions and performing the optimization that finds the balancing handicaps.
 
 ==== Specific handicap functions ====
 
-* [[Hazard]]
-* [[Lanchester]]
-* [[Logistic]]
-* [[Multiplicative]]
+The following specific handicap functions are implemented:
+
+* [[balance.hazard]]
+* [[balance.lanchester]]
+* [[balance.logistic]]
+* [[balance.multiplicative]]
+
+=== Other modules ===
+
+* function: Primarily useful for the <code>zerosum.function.ReciprocalLinearRectifier()</code>, used to enforce positivity constraints on the handicaps.
+* nash: Determines the Nash equilibrium of a game using linear programming.
