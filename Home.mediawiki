@@ -1,3 +1,5 @@
+__NOTOC__
+
 == The paper ==
 
 Balancing Zero-sum Games with One Variable per Strategy
@@ -6,20 +8,28 @@ Balancing Zero-sum Games with One Variable per Strategy
 
 == Python ==
 
-=== balance: The core functionality ===
+This is the primary implementation.
 
-See [[balance]] for details. This module contains the core functionality of defining handicap functions and performing the optimization that finds the balancing handicaps.
+=== zerosum.balance: The core functionality ===
+
+See [[balance]] for details. This package contains the core functionality of defining handicap functions and performing the optimization that finds the balancing handicaps.
 
 ==== Specific handicap functions ====
 
 The following specific handicap functions are implemented:
 
-* [[balance.hazard]]
-* [[balance.lanchester]]
-* [[balance.logistic]]
-* [[balance.multiplicative]]
+* [[zerosum.balance.hazard]]
+* [[zerosum.balance.lanchester]]
+* [[zerosum.balance.logistic]]
+* [[zerosum.balance.multiplicative]]
 
-=== Other modules ===
+=== Other packages ===
 
-* function: Primarily useful for the <code>zerosum.function.ReciprocalLinearRectifier()</code>, used to enforce positivity constraints on the handicaps.
-* nash: Determines the Nash equilibrium of a game using linear programming.
+* zerosum.function: Primarily useful for the <code>zerosum.function.ReciprocalLinearRectifier()</code>, used to enforce positivity constraints on the handicaps.
+* zerosum.nash: Determines the Nash equilibrium of a game using linear programming.
+* examples: Example scripts, including those that correspond to examples from the paper.
+* tests: Unit tests.
+
+== gs (Google Apps Script) ==
+
+This contains a Google Apps Script implementation of Sinkhorn's algorithm, which computes handicaps for a multiplicative handicap function. An example Google Sheet running this script can be found [https://docs.google.com/spreadsheets/d/1qLhMrUB4KQmgUra4EL6dXGb-rVjnJznIQoQ3z6gV60o here]; make a copy to play around with it.
