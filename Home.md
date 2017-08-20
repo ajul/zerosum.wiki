@@ -6,7 +6,7 @@
 
 This is the primary implementation.
 
-## `zerosum.balance`: The core functionality
+## `zerosum.balance` package: The core functionality
 
 This package contains the core functionality of defining handicap functions and performing the optimization that finds the balancing handicaps.
 
@@ -14,7 +14,7 @@ This package contains the core functionality of defining handicap functions and 
 
 * [[zerosum.balance.base]]
 
-The `base` package contains the base classes. Implementing a handicap function is done by extending one of these base classes. See the above page for details.
+The `base` module contains the base classes. Implementing a handicap function is done by extending one of these base classes. See the above page for details.
 
 ### Specific handicap functions
 
@@ -25,7 +25,7 @@ The following specific handicap functions are implemented:
 * [[zerosum.balance.logistic]]
 * [[zerosum.balance.multiplicative]]
 
-## Examples
+## `examples` package
 
 Example scripts presented as Jupyter notebooks.
 
@@ -40,9 +40,9 @@ Additional examples:
 * [Hazard](https://github.com/ajul/zerosum/blob/master/python/examples/hazard.ipynb)
 * [Pok&eacute;mon with dual-type defenders](https://github.com/ajul/zerosum/blob/master/python/examples/pokemon_dual_defender.ipynb)
 
-## Other packages
+## Other packages and modules
 
-* `zerosum.function`: Primarily useful for the `zerosum.function.ReciprocalLinearRectifier()`, used to enforce positivity constraints on the handicaps.
+* `zerosum.function`: Primarily useful for `zerosum.function.ReciprocalLinearRectifier()`, used to enforce positivity constraints on the handicaps.
 * `zerosum.nash`: Determines the Nash equilibrium of a game using linear programming.
 * `tests`: Unit tests.
 
