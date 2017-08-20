@@ -33,3 +33,9 @@ This converts the raw optimization variables `x` to handicaps. Generally used wh
 ## `decanonicalize` (optional)
 
 You might transform the problem input into some canonical form before solving it. Subclasses may implement this method to transform the result's handicaps and payoff matrix back into a form corresponding to the problem statement.
+
+# Optimization notes
+
+## Method
+
+While more exotic optimization methods can provide stronger convergence guarantees, we have elected to use a more off-the-shelf method; namely, we default to `scipy.optimize.root`'s Levenberg–Marquardt, which appears to work quite well in practice.
