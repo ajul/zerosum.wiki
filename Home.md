@@ -19,11 +19,25 @@ The following specific handicap functions are implemented:
 * [[zerosum.balance.logistic]]
 * [[zerosum.balance.multiplicative]]
 
+## Examples
+
+Example scripts presented as Jupyter notebooks.
+
+From the paper:
+
+* [Pok&eacute;mon](https://github.com/ajul/zerosum/blob/master/python/examples/pokemon.ipynb)
+* [Super Street Fighter 2 Turbo](https://github.com/ajul/zerosum/blob/master/python/examples/super_street_fighter_2_turbo.ipynb)
+* [Warhammer 40,000](https://github.com/ajul/zerosum/blob/master/python/examples/wh40k.ipynb)
+
+Additional examples:
+
+* [Hazard](https://github.com/ajul/zerosum/blob/master/python/examples/hazard.ipynb)
+* [Pok&eacute;mon with dual-type defenders](https://github.com/ajul/zerosum/blob/master/python/examples/pokemon_dual_defender.ipynb)
+
 ## Other packages
 
 * `zerosum.function`: Primarily useful for the `zerosum.function.ReciprocalLinearRectifier()`, used to enforce positivity constraints on the handicaps.
 * `zerosum.nash`: Determines the Nash equilibrium of a game using linear programming.
-* `examples`: Example scripts, including those that correspond to examples from the paper.
 * `tests`: Unit tests.
 
 # `gs` (Google Apps Script)
