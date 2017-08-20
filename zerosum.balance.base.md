@@ -29,3 +29,7 @@ Optionally, you may provide methods to compute the derivatives of the payoff mat
 ## `rectifier`
 
 This converts the raw optimization variables `x` to handicaps. Generally used when you want to constrain the handicaps to be strictly positive instead of the entire range (-inf, inf). In this case you will probably want to set this to `zerosum.function.ReciprocalLinearRectifier()`.
+
+## `decanonicalize` (optional)
+
+You might transform the problem input into some canonical form before solving it. Subclasses may implement this method to transform the result's handicaps and payoff matrix back into a form corresponding to the problem statement.
