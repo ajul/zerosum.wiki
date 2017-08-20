@@ -15,3 +15,17 @@ This base class represents symmetric games; that is, the row and column players 
 * Both the row and column player have the same desired Nash equilibrium weights.
 * Both the row and column player are constrained to have the same handicap values.
 * The payoff matrix is square and skew-symmetric (relative to the desired value of the game) regardless of handicaps.
+
+# Creating a subclass
+
+## `handicap_function`
+
+The core of any subclass is the handicap function itself. Each concrete subclass must implement this method, which computes the payoff matrix based on `row_handicaps` and `col_handicaps`. Note that this might be done after transforming the problem into some canonical form---more on this later.
+
+## `row_derivative`, `col_derivative` (optional)
+
+Optionally, you may provide methods to compute the derivatives of the payoff matrix. Specifically, these should return an array of the same size as the payoff matrix, each element of which is the derivative of the corresponding payoff matrix with respect to the corresponding row or column handicap.
+
+## `rectifier`
+
+This converts the raw optimization variables `x` to handicaps. Generally used when you want to constrain the handicaps to be strictly positive instead of the entire range (-inf, inf). In this case you will probably want to set this to `zerosum.function.ReciprocalLinearRectifier()`.
