@@ -25,6 +25,8 @@ The following specific handicap functions are implemented:
 * [[zerosum.balance.logistic]]
 * [[zerosum.balance.multiplicative]]
 
+Note that the concrete classes (e.g. `MultiplicativeBalance`) are imported directly into the parent `zerosum.balance` package, so it is not necessary to import the specific modules; they may be accessed as e.g. `zerosum.balance.MultiplicativeBalance`.
+
 ## `examples` package
 
 Example scripts presented as Jupyter notebooks.
