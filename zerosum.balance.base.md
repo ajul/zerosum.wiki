@@ -36,6 +36,11 @@ You might transform the problem input into some canonical form before solving it
 
 # Optimization notes
 
+## Optimization variables
+
+* `x` refers to the raw optimization variables that are passed to `scipy.optimize.root`.
+* TODO: finalize canonical naming.
+
 ## Method
 
-While more exotic optimization methods can provide stronger convergence guarantees, we have elected to use a more off-the-shelf method; namely, we default to [`scipy.optimize.root`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.root.html)'s Levenberg–Marquardt. Any additional parameters provided to `optimize()` will be passed to this method.
+While more exotic optimization methods can provide stronger convergence guarantees, we have elected to use a more off-the-shelf method; namely, we default to [`scipy.optimize.root`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.root.html)'s Levenberg–Marquardt (`lm`). Any additional parameters provided to `optimize()` will be passed to this method.
