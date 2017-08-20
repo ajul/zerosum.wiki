@@ -8,7 +8,7 @@ This is the primary implementation.
 
 ## `zerosum.balance`: The core functionality
 
-See [[zerosum.balance]] for details. This package contains the core functionality of defining handicap functions and performing the optimization that finds the balancing handicaps.
+This package contains the core functionality of defining handicap functions and performing the optimization that finds the balancing handicaps.
 
 ### Specific handicap functions
 
