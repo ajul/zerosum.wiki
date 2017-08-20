@@ -41,6 +41,12 @@ You might transform the problem input into some canonical form before solving it
 * `x` refers to the raw optimization variables that are passed to `scipy.optimize.root`.
 * TODO: finalize canonical naming.
 
+### Rectification
+
+As mentioned before, in cases where only positive handicaps have meaning, a rectifier is generally used to convert the raw optimization variables `x` with range (-inf, inf) to a strictly positive handicap range (0, inf). Our recommended rectifier is `zerosum.function.ReciprocalLinearRectifier()`, which is equal to 1 + x for positive values and 1 / (1 - x) for negative values. While the exponential function is more elegant from a mathematical standpoint, in practice it occasionally results in floating-point overflows if the optimization algorithm decides to take a large step.
+
 ## Method
 
-While more exotic optimization methods can provide stronger convergence guarantees, we have elected to use a more off-the-shelf method; namely, we default to [`scipy.optimize.root`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.root.html)'s Levenberg–Marquardt (`'lm'`). Any additional parameters provided to `optimize()` will be passed to this method.
+While more exotic optimization methods can provide stronger convergence guarantees, we have elected to use a more off-the-shelf method; namely, we default to [`scipy.optimize.root`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.root.html)'s Levenberg–Marquardt (`'lm'`). On random data this seems to produce more accurate results than `'hybr'`.
+
+Any additional parameters provided to `optimize()` will be passed to `scipy.optimize.root`.
