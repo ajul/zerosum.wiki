@@ -1,6 +1,6 @@
 # Description
 
-This handicap function is similar to the [[Lanchester|zerosum.balance.lanchester]], with two sides fighting until one is eliminated. However, the effect of the handicap (cost) is different: instead of each side being able to afford a quantity of units inversely proportional to cost, each side gets one unit, and payoff is cost of damage dealt minus cost of damage received. As such, the handicaps thus do not affect which side wins, or by how much, but rather the cost of doing so.
+This handicap function is similar to the [[Lanchester|zerosum.balance.lanchester]], with two sides fighting until one is eliminated. However, the effect of the handicap (cost) is different: instead of each side being able to afford a quantity of units inversely proportional to cost, each side gets one unit, and payoff is cost of damage dealt minus cost of damage received. As such, the handicaps thus do not affect which side wins, or by how much, but rather the cost of doing so. Also, the possible payoffs are unbounded.
 
 The Hazard handicap function comes in both non-symmetric and symmetric versions.
 
