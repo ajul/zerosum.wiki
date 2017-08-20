@@ -28,7 +28,7 @@ Optionally, you may provide methods to compute the derivatives of the payoff mat
 
 ## `rectifier`
 
-This converts the raw optimization variables `x` to handicaps. Generally used when you want to constrain the handicaps to be strictly positive instead of the entire range (-inf, inf). In this case you will probably want to set this to `zerosum.function.ReciprocalLinearRectifier()`.
+This converts the raw optimization variables `x` to (canonical) handicaps. This is generally used when you want to constrain the handicaps to be strictly positive instead of the entire range (-inf, inf). In this case you will probably want to set this to `zerosum.function.ReciprocalLinearRectifier()`. Otherwise it is `None` by default, in which case `x` and the handicaps are the same.
 
 ## `decanonicalize` (optional)
 
