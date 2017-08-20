@@ -1,6 +1,6 @@
 # Description
 
-This handicap function produces payoffs equal to the ratio of the handicaps, times some initial value for each pairwise matchup.
+This handicap function produces payoffs equal to the ratio of the handicaps, times some initial value for each pairwise matchup. Unlike the other handicap functions, this one is inherently non-symmetric.
 
 ## Versus Google Apps Script
 
