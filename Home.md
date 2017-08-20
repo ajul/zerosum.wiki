@@ -51,3 +51,5 @@ Additional examples:
 # `gs` (Google Apps Script)
 
 This contains a Google Apps Script implementation of Sinkhorn's algorithm, which computes handicaps for a multiplicative handicap function. An example Google Sheet running this script can be found [here](https://docs.google.com/spreadsheets/d/1qLhMrUB4KQmgUra4EL6dXGb-rVjnJznIQoQ3z6gV60o); make a copy to play around with it.
+
+This does not implement any of the other handicap functions.
