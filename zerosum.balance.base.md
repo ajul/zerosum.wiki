@@ -38,4 +38,4 @@ You might transform the problem input into some canonical form before solving it
 
 ## Method
 
-While more exotic optimization methods can provide stronger convergence guarantees, we have elected to use a more off-the-shelf method; namely, we default to `scipy.optimize.root`'s Levenberg–Marquardt, which appears to work quite well in practice.
+While more exotic optimization methods can provide stronger convergence guarantees, we have elected to use a more off-the-shelf method; namely, we default to [`scipy.optimize.root`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.root.html)'s Levenberg–Marquardt. Any additional parameters provided to `optimize()` will be passed to this method.
