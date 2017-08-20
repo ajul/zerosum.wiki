@@ -10,6 +10,12 @@ This is the primary implementation.
 
 This package contains the core functionality of defining handicap functions and performing the optimization that finds the balancing handicaps.
 
+## Base classes
+
+* [[zerosum.balance.base]]
+
+The `base` package contains the base classes. Implementing a handicap function is done by extending one of these base classes. See the above page for details.
+
 ### Specific handicap functions
 
 The following specific handicap functions are implemented:
