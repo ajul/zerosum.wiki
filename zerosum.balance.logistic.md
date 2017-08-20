@@ -1,6 +1,6 @@
 # Description
 
-This handicap function produces payoffs according to a logistic function whose argument is `row_handicap - col_handicap + offset`, where `offset` is chosen so that when all handicaps are zero the `base_matrix` is recovered. Commonly payoffs represent win rates, and `base_matrix` a matchup chart.
+This handicap function produces payoffs according to a logistic function whose argument is `row_handicap - col_handicap + offset`, where `offset` is chosen so that when all handicaps are zero the `base_matrix` is recovered. Commonly payoffs represent win rates, and `base_matrix` a matchup chart. The logistic handicap function comes in both non-symmetric and symmetric versions.
 
 # Background
 
