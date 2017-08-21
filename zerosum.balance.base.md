@@ -36,14 +36,13 @@ You might transform the problem input into some canonical form before solving it
 
 # Optimization notes
 
-## Optimization variables
-
-* `x` refers to the raw optimization variables that are passed to `scipy.optimize.root`.
-* TODO: finalize canonical naming.
-
 ### Rectification
 
 As mentioned before, in cases where only positive handicaps have meaning, a rectifier is generally used to convert the raw optimization variables `x` with range (-inf, inf) to a strictly positive handicap range (0, inf). Our recommended rectifier is `zerosum.function.ReciprocalLinearRectifier()`, which is equal to 1 + x for positive values and 1 / (1 - x) for negative values. While the exponential function is more elegant from a mathematical standpoint, in practice it occasionally results in floating-point overflows if the optimization algorithm decides to take a large step.
+
+### Decanonicalization
+
+You might transform the problem input into some canonical form before solving it. The handicaps and payoff matrix corresponding to the canonical form are denoted by the short variable names `h`, `h_r`, `h_c`, `F`. At the very end the `decanonicalize()` method is used to decanonicalize them back into the same form as the input, resulting in the final, decanonicalized values `result.handicaps`, `result.row_handicaps`, `result.col_handicaps`, `result.payoff_matrix`.
 
 ## Method
 
