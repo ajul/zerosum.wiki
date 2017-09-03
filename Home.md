@@ -44,7 +44,7 @@ Additional examples:
 
 ## Other packages and modules
 
-* `zerosum.excel`: Microsoft Excel integration. Requires `xlwings`. Unfortunately this only works on Windows.
+* `zerosum.excel`: Microsoft Excel integration via user-defined functions (UDFs). Requires `xlwings`. Unfortunately this only works on Windows.
 * `zerosum.function`: Primarily useful for `zerosum.function.ReciprocalLinearRectifier()`, used to enforce positivity constraints on the handicaps.
 * `zerosum.nash`: Determines the Nash equilibrium of a game using linear programming.
 * `tests`: Unit tests.
