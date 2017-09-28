@@ -13,3 +13,9 @@ Then, go into Excel. Choose
 `File > Options > Trust Center > Trust Center Settings... > Macro Settings`
 
 and enable `Trust access to the VBA project object model`.
+
+## Importing UDFs
+
+`xlwings tab > User Defined Functions (UDFs) > UDF Modules`
+
+Enter `zerosum.excel`.
