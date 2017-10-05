@@ -19,3 +19,8 @@ and enable `Trust access to the VBA project object model`.
 `xlwings tab > User Defined Functions (UDFs) > UDF Modules`
 
 Enter `zerosum.excel`.
+
+## Shortcomings
+
+* At current xlwings UDFs only work on Windows.
+* The UDFs don't seem to work with the Undo command.
